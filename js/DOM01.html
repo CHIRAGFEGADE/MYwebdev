@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dom_Bom</title>
+    <style>
+        body {
+            background-color: #1a1a1a;
+            color: floralwhite;
+            text-align: center;
+        }
+
+        .highlight {
+            background-color: yellow;
+            color: #fff;
+            font-weight: bold;
+        }
+
+        .hidden {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>JavaScript DOM FUN Examples</h1>
+
+    <!-- Example 1 : accessing DOM Elements -->
+
+    <section id="examples-1">
+        <h2>Accessing DOM Elements</h2>
+        <p id="myPara">
+            this is a para, Click the button to change me!
+        </p>
+        <button id="changetextbutton">Change Text</button>
+    </section>
+
+    <!-- Example-2 : Traversing the DOM  -->
+    <section id="example-2">
+        <h2>Traversing the DOM</h2>
+        <ul id="citiesList">
+
+            <li>New York</li>
+            <li>Tokyo</li>
+            <li>Paris</li>
+            <li>London</li>
+
+        </ul>
+        <button id="highlightFirstCity">Highlight First City</button>
+
+    </section>
+
+    <!-- Example-3 -->
+    <section id="example-3">
+        <h2>Manipulating Dom Elements</h2>
+        <div id="coffeeOrder">Order: <span id="coffeeType">Latte</span>
+
+        </div>
+        <button id="changeOrder">change order to espresso</button>
+    </section>
+
+    <!-- Example-4 :Creating and Inserting Elements -->
+
+    <section id="example-4">
+        <h2>Creating and Inserting Elements</h2>
+        <button id="addnewitem">Add a New Item to the Shopping List</button>
+        <ul id="shoppinglist">
+
+            <li>Bread</li>
+            <li>Milk</li>
+
+        </ul>
+    </section>
+
+    <!-- Example-5: Removing DOM Elements -->
+
+    <section id="example-5">
+        <h2>Removing DOM Elements</h2>
+        <ul id="tasklist">
+            <li>task 1</li>
+            <li>task 2</li>
+            <li>task 3</li>
+        </ul>
+        <button id="removelasttask">Remove Last Task</button>
+    </section>
+
+    <script src="01_script.js"></script>
+</body>
+
+</html>
